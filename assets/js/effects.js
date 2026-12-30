@@ -41,6 +41,9 @@
       var host = o.el.parentElement.getBoundingClientRect();
       if (host.bottom < -80 || host.top > vh + 80) return;
       var y = (host.top + host.height / 2 - vh / 2) * o.speed;
+      // The 1.18 scale leaves 9% spare above and below; moving further bares the frame.
+      var spare = host.height * 0.09;
+      y = Math.max(-spare, Math.min(spare, y));
       o.el.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0) scale(1.18)';
     });
   }

@@ -145,7 +145,7 @@
   if (qc) {
     var qcToggle = qc.querySelector('[data-qc-toggle]');
     var QC_KEY = 'diamond-qc-open';
-    var qcOpen = window.innerWidth > 640;
+    var qcOpen = window.innerWidth > 640 && qc.getAttribute('data-qc') !== 'closed';
     try {
       var savedQc = localStorage.getItem(QC_KEY);
       if (savedQc !== null) qcOpen = savedQc === '1';
@@ -179,7 +179,11 @@
     }
   }
 
-  /* ---- Footer year ---------------------------------------------------- */
-  var yr = document.querySelector('[data-year]');
-  if (yr) yr.textContent = new Date().getFullYear();
+  /* ---- Side widgets make way for the footer ---------------------------- */
+  var footer = document.querySelector('.footer, .story-footerbar');
+  if (footer && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      document.body.classList.toggle('at-footer', entries[entries.length - 1].isIntersecting);
+    }).observe(footer);
+  }
 })();
