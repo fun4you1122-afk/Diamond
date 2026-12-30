@@ -97,7 +97,8 @@
     .dots button { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(231,205,146,.55); padding: 0; transition: .3s; }
     .dots button.is-on { background: var(--gold-light); box-shadow: 0 0 12px rgba(197,160,95,.8); transform: scale(1.25); }
 
-    .story-footerbar { text-align: center; padding: 3rem var(--gutter); }
+    .story-footerbar { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.8rem; padding: 3rem var(--gutter); font-size: .82rem; color: #a89c80; }
+    .story-footerbar a:hover { color: var(--gold-pale); }
 
     /* Mobile & reduced-motion fallbacks */
     @media (max-width: 860px), (prefers-reduced-motion: reduce) {
@@ -277,7 +278,15 @@
   </section>
 
   <div class="story-footerbar">
-    <span style="font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#8d8268" data-ar><span class="lang-en">© <span data-year>2026</span> Diamond Events — Weddings &amp; Flowers</span><span class="lang-ar"><bdi dir="ltr">© <span data-year>2026</span></bdi> دايموند إيفنتس — للمناسبات والزهور</span></span>
+    <span class="footer__credit">
+      <span data-ar><span class="lang-en">Website by</span><span class="lang-ar">الموقع من تصميم</span></span>
+      <bdi dir="ltr">WeThink.ae</bdi>
+      <a href="https://www.instagram.com/wethink.ae/" target="_blank" rel="noopener" class="footer__credit-ig" aria-label="WeThink.ae on Instagram">
+        <img src="assets/img/icons/instagram.png" alt="" width="14" height="14">
+        <bdi dir="ltr">@wethink.ae</bdi>
+      </a>
+    </span>
+    <a href="terms.html" data-ar><span class="lang-en">Terms &amp; Conditions</span><span class="lang-ar">الشروط والأحكام</span></a>
   </div>
 
   <!-- Side widgets: Instagram tab, quick-contact drawer, concierge chat -->

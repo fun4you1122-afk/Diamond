@@ -19,6 +19,7 @@ on any static host (Netlify, Vercel, GitHub Pages, cPanel, S3…).
 | `qr-invitations.html` | QR Invitations — paper-vs-digital comparison, 4 steps, use cases, FAQ |
 | `gallery.html` | Gallery — image grid with click-to-zoom lightbox |
 | `contact.html` | Contact — WhatsApp/phone/offices/maps + quick inquiry form |
+| `terms.html` | Terms & Conditions — company details, 13 bilingual clauses incl. refunds (`#refunds`) and privacy (`#privacy`) |
 
 ## Shared assets
 

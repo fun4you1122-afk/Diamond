@@ -55,6 +55,9 @@ Legend: ⬜ needed · ✅ received & wired
 ## Contact (`contact.html`)
 - ✅ page banner (Medeem photo)
 
+## Terms & Conditions (`terms.html`)
+- ✅ page banner (Beach Rotana table photo)
+
 ---
 
 ### Tips for best results
